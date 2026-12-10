@@ -25,7 +25,7 @@ const form = document.querySelector('form');
 const statusMsg = document.querySelector('#form-status');
 
 form.addEventListener('submit', (event) => {
-    event.preventDefault();
+    //
 
     const name = document.querySelector('#name').value.trim();
 
